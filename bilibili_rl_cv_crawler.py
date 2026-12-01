@@ -92,6 +92,7 @@ if __name__ == "__main__":
     rl_id = args.rl_id
     output_dir = args.output_dir
     # rl_id = 528930  # 测试合集：唐诱？创同人小说 共轭
+    Path(output_dir).mkdir(parents=True, exist_ok=True)
     rl_obj = BiliRL(rl_id)
     cv_list = [BiliCV(cv_id) for cv_id in rl_obj.cvid_list]
 
